@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cats Make Life Better</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+  }
+
+  /* Navigation Bar */
+  header {
+    background-color: #a7d3fa;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    border: 2px solid #0066ff;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    color: #222;
+    font-size: 18px;
+  }
+
+  .logo img {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #444;
+    margin: 0 15px;
+    font-size: 14px;
+  }
+
+  nav a:hover {
+    color: #000;
+  }
+
+  .btn {
+    background-color: #ffffff;
+    color: #0066ff;
+    border: 1px solid #0066ff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #0066ff;
+    color: white;
+  }
+
+  /* Hero Section */
+  .hero {
+    background-image: url('https://cdn.pixabay.com/photo/2017/02/20/18/03/cat-2083492_1280.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    margin: 10px 0;
+    font-weight: bold;
+  }
+
+  .hero p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .hero .btn-primary {
+    background-color: #0066ff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .hero .btn-primary:hover {
+    background-color: #0049b5;
+  }
+
+  /* About Section */
+  .about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background-color: #ffffff;
+    padding: 60px 80px;
+  }
+
+  .about img {
+    width: 350px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .about-text {
+    max-width: 500px;
+  }
+
+  .about-text h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .about-text p {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 15px;
+  }
+
+  .about-text ul {
+    list-style: disc;
+    padding-left: 20px;
+    background-color: #f6f9ff;
+    border-radius: 10px;
+    padding: 15px 25px;
+  }
+
+  .about-text li {
+    margin-bottom: 8px;
+    color: #333;
+  }
+
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">
+    🐱 <span>Cat</span>
+  </div>
+  <nav>
+    <a href="#">Overview</a>
+    <a href="#">Why Cats?</a>
+    <a href="#">Diet</a>
+  </nav>
+  <button class="btn">Adopt Meow</button>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Cats Make Life Better</h1>
+  <p>The key to a happy life is having a cat</p>
+  <button class="btn-primary">Adopt Meow</button>
+</section>
+
+<!-- About Section -->
+<section class="about">
+  <img src="https://cdn.pixabay.com/photo/2017/11/09/21/41/cat-2934720_1280.jpg" alt="Cat">
+  <div class="about-text">
+    <h2>A Walking Ego with Fur</h2>
+    <p>It’s true – cats may have an attitude. But they’re also fluffy, fun-to-hold and soft. Here are some other fun facts about cats:</p>
+    <ul>
+      <li>Cats are asleep for 70% of their life</li>
+      <li>Cats are better at problem-solving than dogs</li>
+      <li>Cats sweat through their paws</li>
+      <li>Abraham Lincoln kept four cats in the White House</li>
+    </ul>
+  </div>
+</section>
+
+</body>
+</html>
